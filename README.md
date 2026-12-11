@@ -1,6 +1,6 @@
 # LAB 5 – GIT FLOW & CODE REVIEW
-**Sinh viên:** Do Thi Thu Hoai  
-**Mã sinh viên:** DTC235180078  
+**Sinh viên:** Ha thi thao nguyen 
+**Mã sinh viên:** DTC235180137 
 **Nhóm:** Chưa được cung cấp  
 **Đề tài:** Student Manager – Quản lý sinh viên
 
@@ -9,7 +9,7 @@ Thực hành quản lý mã nguồn bằng Git, tổ chức nhánh theo Git Flow
 
 ## 2. Cấu trúc dự án
 ```text
-Lab5_DTC235180078_Do_Thi_Thu_Hoai/
+Lab5_dtc235180137/
 ├── src/
 │   ├── student.py
 │   └── main.py
